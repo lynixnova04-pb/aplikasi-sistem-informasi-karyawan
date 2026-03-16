@@ -1,0 +1,17 @@
+{
+  "employees": [
+    {
+      "id": "1d2cff97-2b66-4159-8f53-636edfac0411",
+      "nip": "EMP009",
+      "nama": "Andi",
+      "jabatan": "IT Manager",
+      "departemen": "Teknologi",
+      "email": "andi123@gmail.com",
+      "telepon": "086785465786",
+      "tanggalMasuk": "2026-03-16",
+      "status": "Aktif",
+      "gaji": 15000000,
+      "foto": null
+    }
+  ]
+}
